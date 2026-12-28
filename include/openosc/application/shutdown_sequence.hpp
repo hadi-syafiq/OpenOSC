@@ -9,7 +9,8 @@ namespace openosc {
 // 1. Screenshot: an unfinished one may complete for ScreenshotMs, then it is cancelled (its temporary
 //    file removed) so that nothing writes it after the unmount.
 // 2. Save the pending theme/plot and settings once (the normal atomic writer, unchanged).
-// 3. Stop the instruments; recorders may finish for FinishMs, then they are cancelled.
+// 3. Stop the instruments; on power-off the wireless companion can confirm sleep before the latch is
+//    released. Recorders and the companion may finish for FinishMs, then recorders are cancelled.
 // 4. Unmount the volume and restore the NOR's legacy addressing.
 // 5. The action, after NoticeMs on screen if anything above failed.
 //
