@@ -32,7 +32,7 @@ MeterPalette MeterStyles::palette(unsigned scheme, const Theme &theme) {
     switch (scheme) {
     case Amber: return {0x0c0905, 0xffb238, 0xa0702c, 0xffd27a, 0x3a2a12, 0xff7a3d, 0xff5a4f, 0x1f1405};
     case Paper: return {0xe9e3d3, 0x1c1c1a, 0x645d50, 0x1f4e8c, 0xb5ab95, 0xc0262d, 0xc0262d, 0xd8d0be};
-    default: return {theme.background, theme.foreground, theme.muted, theme.accent, theme.grid, 0xf87171, 0xf87171, theme.panel};
+    default: return {theme.background, theme.foreground, theme.muted, theme.accent, theme.grid, 0xb00000, 0xb00000, theme.panel};
     }
 }
 bool MeterLook::operator==(const MeterLook &b) const {
